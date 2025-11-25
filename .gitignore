@@ -1,0 +1,10 @@
+# Ignore files
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+
+# Ignore uploaded images (jika ada)
+assets/images/*.jpg
+assets/images/*.png
+!assets/images/.gitkeep
